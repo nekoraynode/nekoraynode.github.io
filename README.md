@@ -1,4 +1,4 @@
-# Nekoray Node - 12月12日19.9M/S|免费Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-12 10:26:31
+# Nekoray Node - 12月19日19.5M/S|免费Shadowrocket节点/Singbox节点/Clash节点/V2ray节点/SSR节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-19 09:59:58
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://nekoraynode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://nekoraynode.github.io/uploads/2026/12/0-20261212.yaml
-- https://nekoraynode.github.io/uploads/2026/12/1-20261212.yaml
-- https://nekoraynode.github.io/uploads/2026/12/2-20261212.yaml
-- https://nekoraynode.github.io/uploads/2026/12/3-20261212.yaml
-- https://nekoraynode.github.io/uploads/2026/12/4-20261212.yaml
+- https://nekoraynode.github.io/uploads/2026/12/0-20261219.yaml
+- https://nekoraynode.github.io/uploads/2026/12/1-20261219.yaml
+- https://nekoraynode.github.io/uploads/2026/12/2-20261219.yaml
+- https://nekoraynode.github.io/uploads/2026/12/3-20261219.yaml
+- https://nekoraynode.github.io/uploads/2026/12/4-20261219.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://nekoraynode.github.io/uploads/2026/12/0-20261212.txt
-- https://nekoraynode.github.io/uploads/2026/12/1-20261212.txt
-- https://nekoraynode.github.io/uploads/2026/12/2-20261212.txt
-- https://nekoraynode.github.io/uploads/2026/12/3-20261212.txt
-- https://nekoraynode.github.io/uploads/2026/12/4-20261212.txt
+- https://nekoraynode.github.io/uploads/2026/12/0-20261219.txt
+- https://nekoraynode.github.io/uploads/2026/12/1-20261219.txt
+- https://nekoraynode.github.io/uploads/2026/12/2-20261219.txt
+- https://nekoraynode.github.io/uploads/2026/12/3-20261219.txt
+- https://nekoraynode.github.io/uploads/2026/12/4-20261219.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://nekoraynode.github.io/uploads/2026/12/20261212.json
+- https://nekoraynode.github.io/uploads/2026/12/20261219.json
 
 ## 更多Clash节点订阅 ：
 
